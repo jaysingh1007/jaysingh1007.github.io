@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jaskirat Singh — Senior Engineer</title>
+  <meta name="description" content="Portfolio of Jaskirat Singh, Senior Engineer. Projects, skills, and contact information." />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jaskirat Singh — Senior Engineer" />
+  <meta property="og:description" content="Projects, skills, and contact information." />
+  <meta property="og:image" content="/assets/og-image.png" />
+  <meta property="og:url" content="https://your-domain.example" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jaskirat Singh — Senior Engineer" />
+  <meta name="twitter:description" content="Projects, skills, and contact information." />
+  <meta name="twitter:image" content="/assets/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jaskirat Singh",
+    "jobTitle": "Senior Engineer",
+    "url": "https://your-domain.example",
+    "sameAs": []
+  }
+  </script>
+  <script defer src="/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Home">JS</a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰<span class="sr-only">Menu</span></button>
+        <ul id="menu" class="menu">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Hi, I’m <span class="accent">Jaskirat Singh</span>.</h1>
+        <p class="lead">Senior Engineer crafting reliable systems and delightful developer experiences.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="/assets/Jaskirat_Singh_Resume.pdf" download>Download Résumé</a>
+        </div>
+        <ul class="quick-facts">
+          <li>⚙️ Systems Design</li>
+          <li>🚀 Performance & Scale</li>
+          <li>🧪 Testing & Reliability</li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="/assets/profile-placeholder.png" alt="Portrait placeholder of Jaskirat Singh" loading="lazy" width="320" height="320" />
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>Brief description of a standout project. What problem did it solve, and what was your impact?</p>
+          <ul class="tags"><li>TypeScript</li><li>React</li><li>Azure</li></ul>
+          <div class="card-actions">
+            <a class="btn small" href="#" aria-label="View live demo of Project One">Live</a>
+            <a class="btn small" href="#" aria-label="View source code of Project One on GitHub">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Concise summary focusing on measurable outcomes (e.g., reduced latency by 35%).</p>
+          <ul class="tags"><li>Go</li><li>gRPC</li><li>Kubernetes</li></ul>
+          <div class="card-actions">
+            <a class="btn small" href="#">Case Study</a>
+            <a class="btn small" href="#">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>Another representative project; keep copy user-focused and outcome-driven.</p>
+          <ul class="tags"><li>Python</li><li>ML</li><li>A/B Testing</li></ul>
+          <div class="card-actions">
+            <a class="btn small" href="#">Live</a>
+            <a class="btn small" href="#">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <p>Senior Engineer with a track record of shipping reliable systems and leading cross-functional initiatives. Passionate about performance, developer tooling, and clear communication.</p>
+      <p><strong>Highlights:</strong> Led migration to a microservices architecture for X product; designed CI/CD pipelines reducing deploy time by 60%; introduced SLOs and automated rollback strategies.</p>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>Interested in collaborating or have a question? Drop a note below — I’ll get back within 48 hours.</p>
+      <form id="contactForm" action="https://formspree.io/f/your-id" method="POST">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn primary" type="submit">Send</button>
+        <p id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Jaskirat Singh. All rights reserved.</p>
+      <ul class="social">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="#" aria-label="Twitter">Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
